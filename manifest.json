@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-youtube/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-youtube/releases/download/v0.2.0-alpha.7/plugin-youtube.zip",
-  "sha256": "d13adfd4a920c967af0884e0f46112c621f8e353fa9cbc3078d49bc3ef833436"
+  "sha256": "a821e0ac8b9f7697115d39e3d94bf1d22d0f2db0037dfd75c7af262a06d841e3"
 }
